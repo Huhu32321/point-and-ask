@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+eval/out/
+eval/**/out/
+eval/out-smoke/
+# raw proxy recordings (the page replays its own semantic recordings in public/replay)
+public/recordings/

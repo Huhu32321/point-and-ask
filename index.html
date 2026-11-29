@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google" content="notranslate" />
+    <title>Point and Ask</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect x=%271%27 y=%274%27 width=%2714%27 height=%278%27 rx=%272%27 fill=%27%23b5651d%27/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="stage">
+        <div id="view" class="view"></div>
+        <div id="labels" class="labels"></div>
+        <div id="box" class="box" hidden></div>
+        <div id="status" class="status">Loading wall…</div>
+        <div class="hint">Click a stone to point at it · Shift-click to add · Shift-drag to box-select · drag to orbit, scroll to zoom</div>
+      </section>
+
+      <aside class="side">
+        <header class="side-head">
+          <strong>Point and Ask</strong>
+          <span class="uk-muted small">a shared 3D context between you and an AI</span>
+        </header>
+        <div class="selection">
+          <span class="uk-muted small">Pointing at</span>
+          <span id="selChips" class="chips"></span>
+          <button id="clearSel" class="link small" type="button">clear</button>
+        </div>
+        <div id="thread" class="thread-wrap"></div>
+        <div id="tour" class="tour" hidden></div>
+        <form id="ask" class="askbar">
+          <button id="mic" type="button" class="uk-btn secondary" title="Speak your question" hidden>🎤</button>
+          <input id="q" class="uk-input" placeholder="Ask about the stones, e.g. “Is this one bigger than the one to its left?”" autocomplete="off" />
+          <button id="send" class="uk-btn" type="submit">Ask</button>
+        </form>
+        <footer class="side-foot">
+          <label class="small">Context sent
+            <select id="cond" class="uk-input small-select"></select>
+          </label>
+          <button id="reset" class="link small" type="button">new conversation</button>
+          <details class="sent">
+            <summary class="small">What the AI got</summary>
+            <div id="sent"></div>
+          </details>
+        </footer>
+      </aside>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
