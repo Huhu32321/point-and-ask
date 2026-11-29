@@ -1,0 +1,101 @@
+[
+ {
+  "label": "Point at a stone and ask about it",
+  "view": {
+   "position": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    4.324374642899654
+   ],
+   "target": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    0.12437464289965407
+   ]
+  },
+  "selected": [
+   151
+  ],
+  "question": "What can you tell me about this stone?",
+  "caption": "Point at a stone, ask about \u201cthis\u201d"
+ },
+ {
+  "label": "\u201cthe one to its right\u201d",
+  "view": {
+   "position": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    4.324374642899654
+   ],
+   "target": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    0.12437464289965407
+   ]
+  },
+  "selected": [
+   151
+  ],
+  "question": "Which stone is directly to the right of it?",
+  "caption": "The AI answers by highlighting stones in 3D"
+ },
+ {
+  "label": "Follow-up: \u201cthat one\u201d",
+  "view": {
+   "position": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    4.324374642899654
+   ],
+   "target": [
+    -4.082918101044321,
+    -0.3612980852792206,
+    0.12437464289965407
+   ]
+  },
+  "selected": [
+   151
+  ],
+  "question": "Is that one bigger or smaller than the one I'm pointing at?",
+  "caption": "Follow-ups resolve \u201cthat one\u201d through the conversation"
+ },
+ {
+  "label": "No pointing: \u201cthe three largest\u201d",
+  "view": {
+   "position": [
+    -2.7194808822586505,
+    2.7366525065455702,
+    4.329120283793471
+   ],
+   "target": [
+    -2.7194808822586505,
+    2.7366525065455702,
+    0.12912028379347104
+   ]
+  },
+  "selected": [],
+  "question": "Which are the three largest stones in this view?",
+  "caption": "Questions about the whole view"
+ },
+ {
+  "label": "Box-select two stones and compare",
+  "view": {
+   "position": [
+    4.612308132224435,
+    0.015424354648069405,
+    4.314847707549638
+   ],
+   "target": [
+    4.612308132224435,
+    0.015424354648069405,
+    0.1148477075496375
+   ]
+  },
+  "selected": [
+   232,
+   238
+  ],
+  "question": "Which of these two is darker?",
+  "caption": "Select several stones at once"
+ }
+]

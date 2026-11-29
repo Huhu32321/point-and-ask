@@ -248,7 +248,8 @@ async function ask(question: string) {
     ].filter(Boolean).join(" · ");
     b.append(foot);
     pending.replaceWith(b);
-    b.scrollIntoView({ block: "end", behavior: "smooth" });
+    const tw = $("thread");
+    tw.scrollTo({ top: tw.scrollHeight, behavior: "smooth" }); // scroll the thread only, never the page
   }
   busy = false;
   $<HTMLButtonElement>("send").disabled = false;

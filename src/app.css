@@ -22,7 +22,7 @@ body { background: var(--bg); color: var(--text); overflow: hidden; }
 .hint { position: absolute; left: 12px; bottom: 10px; right: 12px; font-size: 0.75rem; color: var(--muted); text-shadow: 0 1px 0 var(--bg); pointer-events: none; }
 
 .side { display: flex; flex-direction: column; min-height: 0; border-left: 1px solid var(--border); background: var(--surface); }
-@media (max-width: 860px) { .side { border-left: 0; border-top: 1px solid var(--border); } }
+@media (max-width: 860px) { .side { border-left: 0; border-top: 1px solid var(--border); } .thread-wrap { max-height: 45vh; } }
 .side-head { padding: 0.8rem 16px 0.4rem; display: flex; flex-direction: column; gap: 0.1rem; }
 .selection { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.4rem 16px 0.6rem; border-bottom: 1px solid var(--border); min-height: 2.2rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }

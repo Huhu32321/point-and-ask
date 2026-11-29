@@ -1,0 +1,73 @@
+{
+ "{\"c\":\"som\",\"q\":\"what can you tell me about this stone?\",\"sel\":[151],\"h\":[]}": {
+  "answer": "Stone 151 is a large, rectangular stone with an area of 0.3128 and a lightness value of 29.7. It is positioned centrally in the wall section shown and has neighbors 163 to its left, 175 to its right, 173 below, and 159 above.",
+  "references": [
+   151
+  ],
+  "points": [
+   [
+    480,
+    560
+   ]
+  ]
+ },
+ "{\"c\":\"som\",\"q\":\"which stone is directly to the right of it?\",\"sel\":[151],\"h\":[[\"what can you tell me about this stone?\",[151],[151]]]}": {
+  "answer": "The stone directly to the right of stone 151 is stone 175.",
+  "references": [
+   151,
+   175
+  ],
+  "points": [
+   [
+    498,
+    602
+   ],
+   [
+    632,
+    622
+   ]
+  ]
+ },
+ "{\"c\":\"som\",\"q\":\"is that one bigger or smaller than the one i'm pointing at?\",\"sel\":[151],\"h\":[[\"what can you tell me about this stone?\",[151],[151]],[\"which stone is directly to the right of it?\",[151],[151,175]]]}": {
+  "answer": "Stone 175 is smaller than stone 151. Stone 151 has an area of 0.3128, while stone 175 has an area of only 0.0297.",
+  "references": [
+   151,
+   175
+  ],
+  "points": [
+   [
+    460,
+    580
+   ],
+   [
+    620,
+    620
+   ]
+  ]
+ },
+ "{\"c\":\"som\",\"q\":\"which are the three largest stones in this view?\",\"sel\":[],\"h\":[[\"what can you tell me about this stone?\",[151],[151]],[\"which stone is directly to the right of it?\",[151],[151,175]],[\"is that one bigger or smaller than the one i'm pointing at?\",[151],[151,175]]]}": {
+  "answer": "The three largest stones in this view are stone 304 with an area of 0.5442, stone 305 with an area of 0.3306, and stone 331 with an area of 0.3121.",
+  "references": [
+   304,
+   305,
+   331
+  ]
+ },
+ "{\"c\":\"som\",\"q\":\"which of these two is darker?\",\"sel\":[232,238],\"h\":[[\"what can you tell me about this stone?\",[151],[151]],[\"which stone is directly to the right of it?\",[151],[151,175]],[\"is that one bigger or smaller than the one i'm pointing at?\",[151],[151,175]],[\"which are the three largest stones in this view?\",[],[304,305,331]]]}": {
+  "answer": "Stone 232 is darker than stone 238. Stone 232 has a lightness value of 32.4, while stone 238 has a higher lightness value of 37.3.",
+  "references": [
+   232,
+   238
+  ],
+  "points": [
+   [
+    353,
+    444
+   ],
+   [
+    390,
+    437
+   ]
+  ]
+ }
+}

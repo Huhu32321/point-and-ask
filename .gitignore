@@ -7,5 +7,6 @@ eval/out/
 eval/**/out/
 eval/out-smoke/
 # raw proxy recordings (the page replays its own semantic recordings in public/replay)
-public/recordings/
+recordings/
 eval/plumbing/recordings/
+eval/recordings/
