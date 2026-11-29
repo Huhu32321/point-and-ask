@@ -1,0 +1,6 @@
+[
+  { "name": "image", "context": "image", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26", "thinking": false },
+  { "name": "data", "context": "data", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26", "thinking": false },
+  { "name": "both", "context": "both", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26", "thinking": false },
+  { "name": "som", "context": "som", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26", "thinking": false }
+]

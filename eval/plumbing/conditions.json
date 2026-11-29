@@ -1,0 +1,4 @@
+[
+  { "name": "image", "context": "image", "provider": "mock", "model": "mock-1" },
+  { "name": "som", "context": "som", "provider": "mock", "model": "mock-1" }
+]
