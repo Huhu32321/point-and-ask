@@ -69,6 +69,8 @@ question ──► context pack (src/context.ts, shared by page and eval)
          ──► highlight + label referenced stones, fly the camera to them; flash clarify candidates
 ```
 
+![One eval view in the Set-of-Mark condition: every visible stone's id drawn on the screenshot](docs/som-example.jpg)
+
 | Path | What |
 |---|---|
 | `src/scene.ts` | point-cloud wall, per-stone marks, ID buffer, screenshots, Set-of-Mark labels, fly-to |
