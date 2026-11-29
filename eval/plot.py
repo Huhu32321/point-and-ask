@@ -35,6 +35,9 @@ for j, c in enumerate(conds):
         hi.append(float(r["max"]) - y)
     ax.bar(xs, ys, bw * 0.92, color=COLOR[c], label=LABEL[c])
     ax.errorbar(xs, ys, yerr=[lo, hi], fmt="none", ecolor="#333", elinewidth=0.8, capsize=2)
+    for x, y in zip(xs, ys):
+        if y == 0:  # a zero bar is invisible: say so
+            ax.text(x, 0.012, "0", ha="center", va="bottom", fontsize=7, color=COLOR[c])
 ax.set_xticks(range(len(groups)), [g[1] for g in groups], fontsize=8)
 ax.set_ylim(0, 1.05)
 ax.yaxis.set_major_formatter(PercentFormatter(1.0))
