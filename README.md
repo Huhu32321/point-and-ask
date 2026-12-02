@@ -4,7 +4,7 @@ Point at stones in a 3D model of a masonry wall, ask an AI about "this one" or "
 
 **[Open the online demo](https://huhu32321.github.io/point-and-ask/)** (replay mode: a five-step guided tour with recorded model answers; pointing, box selection and the 3D view all work, no API key needed).
 
-<!-- GIF goes here (≤ 8 MB), recorded with ?demo=1 -->
+![Guided tour: pointing at stones, follow-up references and box selection, with the answers highlighted on the wall](docs/demo.gif)
 
 ## Why
 
