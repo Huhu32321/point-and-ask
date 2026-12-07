@@ -4,6 +4,8 @@ Point at stones in a 3D model of a masonry wall, ask an AI about "this one" or "
 
 **[Open the online demo](https://huhu32321.github.io/point-and-ask/)** (replay mode: a five-step guided tour with recorded model answers; pointing, box selection and the 3D view all work, no API key needed).
 
+**[Watch the 1.5-minute video](https://youtu.be/uQk0awrF0Ck)** (narrated walkthrough of the demo and the main result).
+
 ![Guided tour: pointing at stones, follow-up references and box selection, with the answers highlighted on the wall](docs/demo.gif)
 
 ## Why
@@ -92,3 +94,7 @@ question ──► context pack (src/context.ts, shared by page and eval)
 - Wall data (point cloud, per-stone segmentation and measurements): [stone-by-stone](https://github.com/Huhu32321/stone-by-stone) (highwall scene).
 - Yang, Zhang, Li, Zou, Li, Gao. *Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V.* arXiv 2310.11441, 2023.
 - [three.js](https://threejs.org) (MIT).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
